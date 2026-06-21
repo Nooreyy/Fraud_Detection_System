@@ -27,3 +27,5 @@ Thumbs.db
 
 # VS Code settings (optional)
 .vscode/
+
+.csv/
